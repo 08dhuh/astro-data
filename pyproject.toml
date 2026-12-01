@@ -15,7 +15,6 @@ dependencies = [
 [tool.poetry]
 packages = [{include = "schema"}]
 [tool.poetry.group.labs.dependencies]
-[tool.poetry.dependencies]
 stellar-isochrones = { path = "./labs/stellar_isochrones", develop = true }
 hubble-redshift = { path = "./labs/hubble_redshift", develop = true }
 
