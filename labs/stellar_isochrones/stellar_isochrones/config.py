@@ -13,13 +13,8 @@ DATA_DIR = os.path.join(BASE_DIR, "..", "..", "..", "data_source", "stellar_isoc
 ZAMS_FILE = os.path.join(DATA_DIR, "ZAMS.csv")
 
 #DEFAULT ISOCHRONES DATA LOCATION
-ISOCHRONE_DIR = os.path.join(DATA_DIR, "isochrones")
-ISOCHRONE_FILE_GLOB_PATTERN = f"{ISOCHRONE_DIR}/*.dat"  
-ISOCHRONE_COLUMNS = [
-    "Z", "age", "log_age", "M_ini", "M_act", "logL/Lo", "logTe", "logG",
-    "Mbol", "Mu", "Mb", "Mv", "Mr", "Mi", "Mj", "Mh", "Mk", "Flum"
-]
 
+ISOCHRONE_TABLE_FILE = os.path.join(DATA_DIR, "isochrones.csv")
 ISOCHRONE_SCHEMA_LIST = ['Z','log_age','Mv','b_v']
 ################################################################
 

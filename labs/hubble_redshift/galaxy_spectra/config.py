@@ -15,8 +15,6 @@ GALAXY_TABLE_COLUMNS = ['id', 'ra', 'dec', 'z', 'rv', 'flux_b']
 GALAXY_SPECTRA_COLUMNS = ['galaxy_id', 'wavelength', 'intensity']
 REFERENCE_LINES_COLUMNS = ['type', 'wavelength', 'label']
 
-FALLBACK_SP_DIR = os.path.join(DATA_DIR, "fallback_sp")
-FALLBACK_SP_GLOB_PATTERN = f"{FALLBACK_SP_DIR}\\*.sp"
 
 GL_IDENTIFIERS = [
     "NGC 1357",

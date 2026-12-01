@@ -1,12 +1,12 @@
 from sqlmodel import Session, select
-from stellar_isochrones.isochrones_loader import read_default_isochrones
+from stellar_isochrones.isochrones_loader import load_isochrone_table
 from stellar_isochrones.zams_loader import load_interpolated_zams
 from stellar_isochrones.cluster_loader import load_cluster_table, load_cluster_ubv
 
 from stellar_isochrones.open_cluster_list_query_process import query_open_cluster_table
 from stellar_isochrones.open_cluster_individual_query_process import query_cluster_ubv, find_alternative_dirname
 
-from stellar_isochrones.config import CLUSTER_TABLE_COLUMNS, CLUSTER_UBV_COLUMNS
+from stellar_isochrones.config import CLUSTER_TABLE_COLUMNS, CLUSTER_UBV_COLUMNS, ISOCHRONE_SCHEMA_LIST
 
 from schema.hr_models import Isochrone, ZAMS, StarCluster, ClusterUBV
 from schema.database import engine
@@ -23,9 +23,9 @@ def insert_isochrone_data():  # TODO: customise arguments
                 print("Isochrone data already exists. Skipping insert.")
                 return
 
-            df = read_default_isochrones()
-            if df.empty:
-                print('invalid dataset')
+            df = load_isochrone_table()
+            if not has_columns(df, ISOCHRONE_SCHEMA_LIST):
+                print("No valid local isochrone table. Skipping insert.")
                 return
 
             iso_records = [

@@ -1,5 +1,7 @@
+import os, argparse
 from sqlmodel import SQLModel
-from schema.database import engine
+from schema.database import engine, DATABASE_PATH
+
 from services.hr_ingestion_service import (
     insert_isochrone_data,
     insert_zams_data,
@@ -12,8 +14,11 @@ from services.hubble_ingestion_service import (
     insert_reference_lines
 )
 
-def setup_db():
+def setup_db(fresh=False):
     try:
+        os.makedirs(os.path.dirname(DATABASE_PATH), exist_ok=True)
+        if fresh:
+            SQLModel.metadata.drop_all(engine)
         SQLModel.metadata.create_all(engine)
         print("Inserting initial data...")
         insert_isochrone_data()
@@ -44,8 +49,14 @@ def setup_hubble_db():
         print(f"Error: {e}")
         raise e
 
+def main():
+    parser = argparse.ArgumentParser(description="Setup the database and populate it with initial data into the designated folder.")
+    parser.add_argument("--fresh", action="store_true", help="Drop and recreate the database tables")
 
-if __name__ == '__main__':
-    setup_db()
+    args = parser.parse_args()
+    setup_db(fresh=args.fresh)
     setup_ubv_db()
     setup_hubble_db()
+
+if __name__ == '__main__':
+    main()
