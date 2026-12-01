@@ -1,0 +1,28 @@
+[project]
+name = "astro-data"
+version = "0.1.0"
+description = "Data processing and storage for the Astro Lab"
+authors = [
+    {name = "Doran Huh, 08dhuh@gmail.com"}
+]
+license = {text = "BSD 2-Clause License"}
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "sqlmodel (>=0.0.22,<0.0.23)",
+    "python-dotenv (>=1.0.1,<2.0.0)",
+    "stellar-isochrones",
+    "hubble-redshift"
+]
+[tool.poetry]
+package-mode = false
+[tool.poetry.dependencies]
+stellar-isochrones = { path = "./labs/stellar_isochrones", develop = true }
+hubble-redshift = { path = "./labs/hubble_redshift", develop = true }
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.4"

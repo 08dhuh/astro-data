@@ -1,0 +1,49 @@
+type,wavelength,label
+absorption,3933.663,K
+absorption,3968.465,H
+absorption,4304.399,G
+absorption,5175.259,Mg
+absorption,5893.967,Na
+absorption,8498.025,CaII
+absorption,8542.093,CaII
+absorption,8662.141,CaII
+balmer,4101.732,Hδ
+balmer,4340.46,Hγ
+balmer,4861.322,Hβ
+balmer,6562.797,Hα
+emission,1033.82,O VI
+emission,1215.24,Lyα
+emission,1240.81,N V
+emission,1305.53,O I
+emission,1335.31,C II
+emission,1397.61,Si IV
+emission,1399.8,Si IV + O IV
+emission,1549.48,C IV
+emission,1640.4,He II
+emission,1665.85,O III
+emission,1857.4,Al III
+emission,1908.734,C III
+emission,2325.286,C II
+emission,2438.76,Ne IV
+emission,2798.292,Mg II
+emission,3345.828,Ne V
+emission,3425.868,Ne VI
+emission,3726.032,O II
+emission,3728.815,O II
+emission,3887.898,He I
+emission,4071.15,S II
+emission,4101.732,Hδ
+emission,4340.46,Hγ
+emission,4363.21,O III
+emission,4861.322,Hβ
+emission,4931.226,O III
+emission,4958.911,O III
+emission,5006.843,O III
+emission,6300.304,O I
+emission,6363.777,O I
+emission,6527.227,N I
+emission,6548.051,N II
+emission,6562.797,Hα
+emission,6583.451,N II
+emission,6716.436,S II
+emission,6730.812,S II
