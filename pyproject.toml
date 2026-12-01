@@ -10,12 +10,11 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "sqlmodel (>=0.0.22,<0.0.23)",
-    "python-dotenv (>=1.0.1,<2.0.0)",
-    "stellar-isochrones",
-    "hubble-redshift"
+    "python-dotenv (>=1.0.1,<2.0.0)"
 ]
 [tool.poetry]
-package-mode = false
+packages = [{include = "schema"}]
+[tool.poetry.group.labs.dependencies]
 [tool.poetry.dependencies]
 stellar-isochrones = { path = "./labs/stellar_isochrones", develop = true }
 hubble-redshift = { path = "./labs/hubble_redshift", develop = true }
