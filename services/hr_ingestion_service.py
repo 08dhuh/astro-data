@@ -45,7 +45,7 @@ def insert_isochrone_data():  # TODO: customise arguments
         print(f"Error: {e}")
 
 
-def insert_zams_data(interporlate=True, num_points=500):
+def insert_zams_data(interporlate=False, num_points=500):
     try:
         with Session(engine) as session:
             # first check if the zams table exists

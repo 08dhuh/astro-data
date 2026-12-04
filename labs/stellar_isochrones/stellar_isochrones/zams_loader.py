@@ -14,10 +14,12 @@ def interpolate_zams(zams_df_raw: pd.DataFrame,
     m_v_values = cs(b_v_values)
     return pd.DataFrame({'b_v': b_v_values, 'Mv': m_v_values})
 
-def load_interpolated_zams(interpolate:bool=True, 
-                           num_points=500) -> pd.DataFrame:
+def load_interpolated_zams(interpolate:bool, 
+                           num_points:int|None=None) -> pd.DataFrame:
     """Wrapper function that reads and interpolates ZAMS in one step."""
     raw_zams = read_zams()
     if interpolate:
+        if num_points is None:
+            raise ValueError("num_points must be specified when interpolate is True")
         return interpolate_zams(raw_zams, num_points)
     return raw_zams

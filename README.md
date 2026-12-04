@@ -48,7 +48,7 @@ poetry run python init_db.py --fresh
 | `hubble_redshift/spectra.csv` | [6] |
 | `hubble_redshift/reference_lines.csv` | [7]; vacuum to air conversion: [8] |
 
-[1] J. S. Drilling & A. Landolt. (2000). *Allen's Astrophysical Quantities*, 4th edition; ed. A. N. Cox, Table 15.9, 390–391. AIP Press / Springer, New York. doi:10.1007/978-1-4612-1186-0.
+[1] M. J. Pecaut & E. E. Mamajek. (2013). *Intrinsic Colors, Temperatures, and Bolometric Corrections of Pre-main-sequence Stars*, in *The Astrophysical Journal Supplement Series*, Vol. 208, 9. doi:10.1088/0067-0049/208/1/9. Table: E. E. Mamajek, *A Modern Mean Dwarf Stellar Color and Effective Temperature Sequence*, Version 2022.04.16. https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt.
 
 [2] L. Girardi, A. Bressan, G. Bertelli, & C. Chiosi. (2000). *Evolutionary Tracks and Isochrones for Low- and Intermediate-Mass Stars: From 0.15 to 7 M☉, and from Z=0.0004 to 0.03*, in *Astronomy & Astrophysics Supplement Series*, Vol. 141, 371–383. doi:10.1051/aas:2000126. https://pleiadi.oapd.inaf.it/#data4.
 
