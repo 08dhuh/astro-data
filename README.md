@@ -40,7 +40,7 @@ poetry run python init_db.py --fresh
 
 | File | Source |
 |---|---|
-| `stellar_isochrones/ZAMS.csv` | [1], Table 15.9 |
+| `stellar_isochrones/ZAMS.csv` | [1] |
 | `stellar_isochrones/isochrones.csv` | [2] |
 | `stellar_isochrones/clusters.csv` | [3]; [4]; [5] |
 | `stellar_isochrones/cluster_ubv.csv` | [3] |
