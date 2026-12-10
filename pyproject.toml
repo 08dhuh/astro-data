@@ -1,7 +1,7 @@
 [project]
 name = "astro-data"
 version = "0.1.0"
-description = "Data processing and storage for the Astro Lab"
+description = "Data processing and storage for LUMOS"
 authors = [
     {name = "Doran Huh, 08dhuh@gmail.com"}
 ]
