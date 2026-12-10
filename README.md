@@ -1,8 +1,8 @@
-# Astro Lab Data
+# LUMOS Data
 
-This houses/builds the source data for the Astro Lab. 
+This houses/builds the source data for LUMOS (Lab for University of Melbourne Observational Simulations).
 
-The Astro Lab consists of three repos:
+LUMOS consists of three repos:
 
 - [astro-front](https://github.com/08dhuh/astro-front): the frontend web application
 - [astro-backend](https://github.com/08dhuh/astro-backend): the backend API
